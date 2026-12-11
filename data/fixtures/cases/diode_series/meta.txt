@@ -1,0 +1,7 @@
+mode dc
+err_cap 0.05
+kcl_cap 1e-4
+gmin inject
+damp limit
+converge volt
+max_newton 50

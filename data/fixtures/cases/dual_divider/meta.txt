@@ -1,0 +1,5 @@
+mode dc
+dual_lock a
+err_cap 1e-5
+kcl_cap 1e-8
+gmin inject

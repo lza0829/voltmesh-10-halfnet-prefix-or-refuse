@@ -1,0 +1,4 @@
+mode dc
+err_cap 1e-5
+kcl_cap 1e-6
+gmin inject

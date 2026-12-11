@@ -1,0 +1,5 @@
+mode dc
+converge curr
+err_cap 1e-6
+kcl_cap 1e-8
+gmin inject

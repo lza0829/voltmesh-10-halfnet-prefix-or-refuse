@@ -1,0 +1,8 @@
+mode tran
+integrate be
+init uic
+tstop 0.01
+tstep 0.0001
+err_cap 0.05
+kcl_cap 1e-3
+gmin inject
